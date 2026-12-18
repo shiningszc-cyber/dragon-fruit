@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #0b0614;
+    color: #f8fafc;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes float-idle {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -5px, 0) scale(1.015);
+  }
+}
+
+@keyframes shield-pulse {
+  0% {
+    transform: scale(0.65) rotate(-12deg);
+    opacity: 0;
+  }
+  30% {
+    transform: scale(1.06) rotate(4deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.22) rotate(12deg);
+    opacity: 0;
+  }
+}
+
+@keyframes arrow-streak {
+  0% {
+    transform: translate(-110%, 35%) rotate(-14deg) scale(0.7);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(125%, -45%) rotate(-14deg) scale(1.18);
+    opacity: 0;
+  }
+}
+
+@keyframes lightning-flash {
+  0%, 100% {
+    opacity: 0;
+  }
+  15%, 45% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 0.25;
+  }
+  70% {
+    opacity: 0.85;
+  }
+}
+
+.animate-float-idle {
+  animation: float-idle 3.2s ease-in-out infinite;
+}
+
+.animate-shield-pulse {
+  animation: shield-pulse 0.72s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-arrow-streak {
+  animation: arrow-streak 0.56s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-lightning-flash {
+  animation: lightning-flash 0.55s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-idle,
+  .animate-shield-pulse,
+  .animate-arrow-streak,
+  .animate-lightning-flash {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Dragon Fruit Battle Card",
+  "description": "Interactive Dragon Fruit Time Beast monster card with colorful attacks, animations, health bar, and live battle log.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
