@@ -29,7 +29,7 @@ const MONSTER_PROFILES: Record<MonsterForm, MonsterProfile> = {
     kicker: '★ Your Monster · Time Beast',
     name: 'DRAGON FRUIT',
     maxHp: MAX_BATTLE_HP,
-    imageSrc: '/assets/dragon_fruit_art.png',
+    imageSrc: `${import.meta.env.BASE_URL}assets/dragon_fruit_art.png`,
     imageAlt:
       'Dragon Fruit monster character — small pink spotted bobcat with leafy green ears and pink bow',
     flavorLead: 'A bobcat so small she fits in a fruit bowl.',
@@ -48,7 +48,7 @@ const MONSTER_PROFILES: Record<MonsterForm, MonsterProfile> = {
     kicker: '★★ Mega Evolution · Time Queen',
     name: 'MEGA DRAGON FRUIT',
     maxHp: MAX_BATTLE_HP,
-    imageSrc: '/assets/mega_dragon_fruit_art.png',
+    imageSrc: `${import.meta.env.BASE_URL}assets/mega_dragon_fruit_art.png`,
     imageAlt: 'Mega Dragon Fruit monster character leaping inside a glowing celestial clock frame',
     flavorLead: 'When the clock strikes twelve, Dragon Fruit evolves.',
     flavorBold: 'Same bow. Sharper claws.',
