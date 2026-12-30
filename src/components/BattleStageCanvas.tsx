@@ -159,7 +159,6 @@ export function BattleStageCanvas({
   // Load character images
   useEffect(() => {
     const img = new Image();
-    img.crossOrigin = 'anonymous';
     img.src = playerImageSrc;
     img.onload = () => {
       playerImgRef.current = img;
@@ -168,7 +167,6 @@ export function BattleStageCanvas({
 
   useEffect(() => {
     const img = new Image();
-    img.crossOrigin = 'anonymous';
     img.src = rivalImageSrc;
     img.onload = () => {
       rivalImgRef.current = img;
